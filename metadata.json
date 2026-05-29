@@ -1,0 +1,6 @@
+{
+  "name": "Globe Teleservices",
+  "description": "Enterprise global carrier services from Globe Teleservices (GTS), featuring direct A2P messaging gateway, premium voice interconnect node, and Armour security shielding.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
